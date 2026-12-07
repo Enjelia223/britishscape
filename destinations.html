@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destinations Overview - BritScape</title>
+    <meta name="generator" content="VSCode">
+    <meta name="author" content="Enjelia">
+    <meta name="keywords" content="UK Destinations, London, Edinburgh, Lake District, Travel Guide">
+    <meta name="description" content="Explore popular travel destinations across the United Kingdom, from vibrant cosmopolitan London to historic Edinburgh and scenic Lake District.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER & NAVIGASI -->
+    <header class="site-header">
+        <div class="nav-container">
+            <a href="index.html" class="brand-logo" aria-label="BritScape Home">
+                <span class="brand-name">BritScape</span>
+                <span class="brand-tagline">United Kingdom Travel Guide</span>
+            </a>
+
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                &#9776;
+            </button>
+
+            <nav>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="destinations.html" class="nav-link active">Destinations</a></li>
+                    <li><a href="travel-tips.html" class="nav-link">Travel Tips</a></li>
+                    <li><a href="about.html" class="nav-link">About UK</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="sub-banner">
+        <span>Popular Destinations &bull; England &amp; Scotland Itineraries</span>
+    </div>
+
+    <!-- KONTEN UTAMA -->
+    <main class="site-main">
+        <div class="container">
+
+            <!-- Breadcrumb Navigasi -->
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+                <a href="index.html">Home</a>
+                <span>&rsaquo;</span>
+                <strong>Destinations</strong>
+            </nav>
+
+            <!-- Page Hero Banner -->
+            <section class="page-hero">
+                <div class="container page-hero-inner">
+                    <div class="page-hero-text">
+                        <span class="badge" style="margin-bottom: 0.6rem;">Travel Catalog</span>
+                        <h1>Popular UK Destinations</h1>
+                        <p class="page-subtitle">Discover the captivating variety of Great Britain — from bustling metropolises to serene highlands and quiet lakeside villages.</p>
+                    </div>
+                    <div class="page-hero-image">
+                        <img src="foto/london.jpg" alt="London skyline view across River Thames">
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 1: Destination Cards Grid -->
+            <section style="margin-bottom: 3.5rem;">
+                <div class="section-header">
+                    <h2>Featured Highlights</h2>
+                    <p>Select a destination below to read in-depth details, highlights, practical transportation advice, and visitor tips.</p>
+                </div>
+
+                <div class="card-grid">
+                    <!-- Destinasi 1: London -->
+                    <article class="destination-card">
+                        <div class="card-image-wrap">
+                            <img src="foto/london.jpg" alt="London Elizabeth Tower (Big Ben) and Westminster Bridge">
+                            <span class="card-image-badge">Capital City</span>
+                        </div>
+                        <div class="card-content">
+                            <h3>London</h3>
+                            <span class="card-location">England &bull; Greater London</span>
+                            <p>The iconic capital of the United Kingdom, renowned for its centuries-old landmarks, world-class theatre in the West End, and iconic red double-decker buses.</p>
+                            <ul class="card-features">
+                                <li><strong>Key Sights:</strong> Big Ben, Tower Bridge, London Eye</li>
+                                <li><strong>Vibe:</strong> Fast-paced, cultural, historic</li>
+                                <li><strong>Transit:</strong> London Underground (The Tube)</li>
+                            </ul>
+                            <div class="card-actions">
+                                <a href="london.html" class="btn btn-forest">Explore London Guide &raquo;</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Destinasi 2: Edinburgh -->
+                    <article class="destination-card">
+                        <div class="card-image-wrap">
+                            <img src="foto/edinburgh.jpg" alt="Edinburgh Castle illuminated atop the volcanic crags in Scotland">
+                            <span class="card-image-badge">Historic Capital</span>
+                        </div>
+                        <div class="card-content">
+                            <h3>Edinburgh</h3>
+                            <span class="card-location">Scotland &bull; City of Edinburgh</span>
+                            <p>A mesmerizing Scottish city divided between a medieval Old Town and an elegant Georgian New Town, crowned by its imposing hilltop fortress.</p>
+                            <ul class="card-features">
+                                <li><strong>Key Sights:</strong> Edinburgh Castle, Royal Mile, Arthur's Seat</li>
+                                <li><strong>Vibe:</strong> Atmospheric, romantic, mythical</li>
+                                <li><strong>Transit:</strong> Extremely walkable city center &amp; trams</li>
+                            </ul>
+                            <div class="card-actions">
+                                <a href="edinburgh.html" class="btn btn-forest">Explore Edinburgh Guide &raquo;</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Destinasi 3: Lake District -->
+                    <article class="destination-card">
+                        <div class="card-image-wrap">
+                            <img src="foto/lake.jpg" alt="Rowboats and peaceful pier on Derwent Water lake in Cumbria">
+                            <span class="card-image-badge">National Park</span>
+                        </div>
+                        <div class="card-content">
+                            <h3>Lake District</h3>
+                            <span class="card-location">North West England &bull; Cumbria</span>
+                            <p>England's premier national park and UNESCO World Heritage site, famous for picturesque lakes, rugged mountain fells, and traditional slate stone cottages.</p>
+                            <ul class="card-features">
+                                <li><strong>Key Sights:</strong> Lake Windermere, Keswick, Scafell Pike</li>
+                                <li><strong>Vibe:</strong> Peaceful, scenic, nature lovers</li>
+                                <li><strong>Transit:</strong> Scenic Stagecoach buses &amp; lake cruises</li>
+                            </ul>
+                            <div class="card-actions">
+                                <a href="lake-district.html" class="btn btn-forest">Explore Lake District Guide &raquo;</a>
+                            </div>
+                        </div>
+                    </article>
+
+             <!-- Destinasi 4: Castle Harpot -->
+                    <article class="destination-card">
+                        <div class="card-image-wrap">
+                            <img src="foto/lake.jpg" alt="Rowboats and peaceful pier on Derwent Water lake in Cumbria">
+                            <span class="card-image-badge">Castle Harpot </span>
+                        </div>
+                        <div class="card-content">
+                            <h3>Castle Harpot</h3>
+                            <span class="card-location">North West England </span>
+                            <p>England's premier national park and UNESCO World Heritage site, famous for picturesque lakes, rugged mountain fells, and traditional slate stone cottages.</p>
+                            <ul class="card-features">
+                                <li><strong>Key Sights:</strong> Lake Windermere, Keswick, Scafell Pike</li>
+                                <li><strong>Vibe:</strong> Peaceful, scenic, nature lovers</li>
+                                <li><strong>Transit:</strong> Scenic Stagecoach buses &amp; lake cruises</li>
+                            </ul>
+                            <div class="card-actions">
+                                <a href="lake-district.html" class="btn btn-forest">Explore Lake District Guide &raquo;</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <!-- Section 2: Destinations Comparison Table (Responsive Table) -->
+            <section style="margin-bottom: 3.5rem;">
+                <div class="section-header">
+                    <h2>Destinations Quick Comparison</h2>
+                    <p>Compare key factors to help decide how to allocate your travel days across the United Kingdom.</p>
+                </div>
+
+                <div class="table-responsive">
+                    <table class="styled-table">
+                        <thead>
+                            <tr>
+                                <th>Destination</th>
+                                <th>Country / Region</th>
+                                <th>Atmosphere</th>
+                                <th>Recommended Stay</th>
+                                <th>Best Arrival Route</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong><a href="london.html">London</a></strong></td>
+                                <td>England (South East)</td>
+                                <td>Vibrant metropolis, museums, royal palaces</td>
+                                <td>3 &ndash; 5 Days</td>
+                                <td>Heathrow / Gatwick Airport or St Pancras Eurostar</td>
+                            </tr>
+                            <tr>
+                                <td><strong><a href="edinburgh.html">Edinburgh</a></strong></td>
+                                <td>Scotland (Lowlands)</td>
+                                <td>Historic, castle views, cobblestone lanes</td>
+                                <td>2 &ndash; 3 Days</td>
+                                <td>4.5h LNER Train from London King's Cross or Edinburgh Airport</td>
+                            </tr>
+                            <tr>
+                                <td><strong><a href="lake-district.html">Lake District</a></strong></td>
+                                <td>England (North West)</td>
+                                <td>Tranquil nature, lakes, hiking trails</td>
+                                <td>2 &ndash; 4 Days</td>
+                                <td>Train to Oxenholme Lake District station from London/Manchester</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- Section 3: Official Tourism Resources -->
+            <section class="cta-banner">
+                <h3>Official Tourism Links</h3>
+                <p>BritScape recommends checking official visitor portals for real-time attraction tickets, museum schedules, and seasonal event dates.</p>
+                <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+                    <a href="https://www.visitlondon.com" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Visit London Official &raquo;</a>
+                    <a href="https://edinburgh.org" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Visit Edinburgh Official &raquo;</a>
+                    <a href="https://www.lakedistrict.gov.uk" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Lake District Park Authority &raquo;</a>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3>BritScape</h3>
+                    <p>Your simple, comprehensive guide to exploring the history, nature, and culture of the United Kingdom.</p>
+                    <p style="font-size: 0.85rem; color: var(--color-accent); margin-top: 0.5rem;">
+                        Project Web Programming 1 
+                    </p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="destinations.html">Destinations</a></li>
+                        <li><a href="travel-tips.html">Travel Tips</a></li>
+                        <li><a href="about.html">About UK</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Destinations</h4>
+                    <ul class="footer-links">
+                        <li><a href="london.html">London</a></li>
+                        <li><a href="edinburgh.html">Edinburgh</a></li>
+                        <li><a href="lake-district.html">Lake District</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 BritScape. Designed & Developed by Enjelia for Web Programming 1.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

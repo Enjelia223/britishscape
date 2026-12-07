@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BritScape - Your Guide to Exploring the United Kingdom</title>
+    <meta name="generator" content="VSCode">
+    <meta name="author" content="Enjelia">
+    <meta name="keywords" content="UK, Travel, London, Edinburgh, Lake District, Britain, Tourism">
+    <meta name="description" content="BritScape is your essential guide to discovering historic cities, natural landscapes, and cultural wonders across the United Kingdom.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER & NAVIGASI UTAMA -->
+    <header class="site-header">
+        <div class="nav-container">
+            <a href="index.html" class="brand-logo" aria-label="BritScape Home">
+                <span class="brand-name">BritScape</span>
+                <span class="brand-tagline">United Kingdom Travel Guide</span>
+            </a>
+
+            <!-- Tombol Hamburger untuk mobile -->
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                &#9776;
+            </button>
+
+            <!-- Menu Navigasi Utama -->
+            <nav>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html" class="nav-link active">Home</a></li>
+                    <li><a href="destinations.html" class="nav-link">Destinations</a></li>
+                    <li><a href="travel-tips.html" class="nav-link">Travel Tips</a></li>
+                    <li><a href="about.html" class="nav-link">About UK</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Sub-banner  -->
+    <div class="sub-banner">
+        <span>Discover royal palaces, misty highlands, tranquil lakes, and timeless British heritage</span>
+    </div>
+
+    <!-- KONTEN UTAMA -->
+    <main class="site-main">
+        <div class="container">
+
+            <!-- 1. HERO SECTION -->
+            <section class="hero-home">
+                <div class="hero-content">
+                    <span class="hero-badge">Welcome to BritScape</span>
+                    <h1>Explore the United Kingdom</h1>
+                    <p>
+                        From the historic avenues and bustling riverbanks of London to the dramatic crags of Edinburgh and the serene waters of the Lake District, the United Kingdom offers an unforgettable journey through time and nature.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="destinations.html" class="btn btn-primary">Explore Destinations &raquo;</a>
+                        <a href="travel-tips.html" class="btn btn-outline" style="margin-left: 0.5rem;">Travel Checklist</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 2. QUICK INTRODUCTION SECTION -->
+            <section style="margin-bottom: 3.5rem;">
+                <div class="section-header">
+                    <h2>Your Journey Begins Here</h2>
+                    <p>BritScape brings together essential itineraries, regional highlights, and practical tips designed for travelers planning their first visit to Great Britain.</p>
+                </div>
+
+                <div class="pillars-grid">
+                    <div class="pillar-card">
+                        <h3>Historic Landmarks</h3>
+                        <p>Walk through centuries of living history — from Roman baths and medieval castles to royal palaces and iconic clock towers.</p>
+                    </div>
+                    <div class="pillar-card">
+                        <h3>Scenic Landscapes</h3>
+                        <p>Immerse yourself in breathtaking national parks, tranquil mirror-like lakes, rugged Scottish highlands, and picturesque coastlines.</p>
+                    </div>
+                    <div class="pillar-card">
+                        <h3>Vibrant Culture</h3>
+                        <p>Enjoy world-class museums with free admission, classic afternoon tea, lively west-end theatre, and warm local hospitality.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 3. FEATURED DESTINATIONS PREVIEW -->
+            <section style="margin-bottom: 3.5rem;">
+                <div class="section-header">
+                    <h2>Featured Destinations</h2>
+                    <p>Three must-visit regions that capture the essence, energy, and breathtaking variety of the UK.</p>
+                </div>
+
+                <div class="card-grid">
+                    <!-- Kartu 1: London -->
+                    <article class="destination-card">
+                        <div class="card-image-wrap">
+                            <img src="foto/london.jpg" alt="London skyline featuring Big Ben and Tower Bridge across River Thames">
+                            <span class="card-image-badge">Capital City</span>
+                        </div>
+                        <div class="card-content">
+                            <h3>London</h3>
+                            <span class="card-location">England &bull; Greater London</span>
+                            <p>The iconic capital of the United Kingdom, famous for its historic landmarks, world-class free museums, and vibrant Thames riverfront.</p>
+                            <ul class="card-features">
+                                <li>Big Ben & Houses of Parliament</li>
+                                <li>Tower Bridge & Tower of London</li>
+                                <li>Historic Red Double-Decker Buses</li>
+                            </ul>
+                            <div class="card-actions">
+                                <a href="london.html" class="btn btn-forest">Read London Guide &raquo;</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Kartu 2: Edinburgh -->
+                    <article class="destination-card">
+                        <div class="card-image-wrap">
+                            <img src="foto/edinburgh.jpg" alt="Historic Edinburgh Castle illuminated on Castle Rock in Scotland">
+                            <span class="card-image-badge">Historic Capital</span>
+                        </div>
+                        <div class="card-content">
+                            <h3>Edinburgh</h3>
+                            <span class="card-location">Scotland &bull; Midlothian</span>
+                            <p>Scotland's majestic capital, where dramatic volcanic hills meet medieval cobbled alleys along the famous Royal Mile.</p>
+                            <ul class="card-features">
+                                <li>Edinburgh Castle & Royal Mile</li>
+                                <li>Arthur's Seat Volcanic Peak</li>
+                                <li>Rich Scottish Folklore & Festivals</li>
+                            </ul>
+                            <div class="card-actions">
+                                <a href="edinburgh.html" class="btn btn-forest">Read Edinburgh Guide &raquo;</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Kartu 3: Lake District -->
+                    <article class="destination-card">
+                        <div class="card-image-wrap">
+                            <img src="foto/lake.jpg" alt="Boats and wooden pier on Derwent Water in Lake District National Park">
+                            <span class="card-image-badge">National Park</span>
+                        </div>
+                        <div class="card-content">
+                            <h3>Lake District</h3>
+                            <span class="card-location">North West England &bull; Cumbria</span>
+                            <p>England's premier national park and UNESCO World Heritage site, celebrated for its sparkling lakes, rugged fells, and literary history.</p>
+                            <ul class="card-features">
+                                <li>Lake Windermere & Derwentwater</li>
+                                <li>Scenic Fell Walking & Hiking Trails</li>
+                                <li>Inspiration for Beatrix Potter & Wordsworth</li>
+                            </ul>
+                            <div class="card-actions">
+                                <a href="lake-district.html" class="btn btn-forest">Read Lake District Guide &raquo;</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div style="text-align: center;">
+                    <a href="destinations.html" class="btn btn-primary">View All Destinations &raquo;</a>
+                </div>
+            </section>
+
+            <!-- 4. TRAVEL PREPARATION -->
+            <section class="cta-banner">
+                <h3>Planning Your UK Trip?</h3>
+                <p>Read our beginner-friendly checklist covering visas, weather expectations, currency cards, and smart packing essentials.</p>
+                <a href="travel-tips.html" class="btn btn-forest">View Travel Tips &raquo;</a>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Kolom 1: Profil Brand -->
+                <div class="footer-brand">
+                    <h3>BritScape</h3>
+                    <p>Your simple, comprehensive guide to exploring the history, nature, and culture of the United Kingdom.</p>
+                    <p style="font-size: 0.85rem; color: var(--color-accent); margin-top: 0.5rem;">
+                        Project Web Programming 1 
+                    </p>
+                </div>
+
+                <!-- Kolom 2: Navigasi Cepat -->
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="destinations.html">Destinations</a></li>
+                        <li><a href="travel-tips.html">Travel Tips</a></li>
+                        <li><a href="about.html">About UK</a></li>
+                    </ul>
+                </div>
+
+                <!-- Kolom 3: Tujuan Wisata -->
+                <div class="footer-col">
+                    <h4>Destinations</h4>
+                    <ul class="footer-links">
+                        <li><a href="london.html">London</a></li>
+                        <li><a href="edinburgh.html">Edinburgh</a></li>
+                        <li><a href="lake-district.html">Lake District</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 BritScape. Designed & Developed by Enjelia for Web Programming 1.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script JavaScript untuk toggle navigasi mobile -->
+    <script src="script.js"></script>
+</body>
+</html>
